@@ -4,9 +4,9 @@
 
 I'm a programming student interested in software development, game development, and Machine Learning.
 
-I enjoy building things from scratch, exploring how technologies work under the hood, and turning ideas into working applications.
+I enjoy building things from scratch, exploring how technologies work under the hood, and turning ideas into working products.
 
-I'm particularly interested in developing desktop applications, Android apps, and independent software projects.
+I'm particularly interested in ML, desktop applications, and independent software projects.
 
 ---
 
@@ -94,9 +94,5 @@ An independent game development project featuring custom levels, gameplay mechan
 
 ### 📫 Find Me Around the Web
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danpl2006)
-[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://danpl2006.itch.io/john-ball)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:styoda6@gmail.com)
 ---
-
-*Learning, building, and figuring things out one project at a time.*
