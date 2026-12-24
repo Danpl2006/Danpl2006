@@ -1,80 +1,102 @@
 # Hey, I'm Dany! 👋
 
-### Software Developer | ML Enthusiast | Independent Creator
+### Python Developer | Game Development | Machine Learning
 
-I'm a programming student interested in building things, understanding how technology works, and turning ideas into real products.
+I'm a programming student interested in software development, game development, and Machine Learning.
 
-I enjoy exploring different areas of computer science, experimenting with Machine Learning, and developing independent projects.
+I enjoy building things from scratch, exploring how technologies work under the hood, and turning ideas into working applications.
 
-My goal is to become more than just a developer — I want to create meaningful products, build teams, and bring ambitious ideas to life.
+I'm particularly interested in developing desktop applications, Android apps, and independent software projects.
 
 ---
 
-### 🛠️ Tech Stack
+### 🛠️ Technologies & Tools
 
-**Languages & Development**
+#### 💻 Programming Languages
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
 
-**Tools & Technologies**
+- **Python** — Main programming language.
+- **C++** — Currently learning.
+- **Kotlin** — Currently learning, with an interest in Android development.
+
+#### 🎮 Game Development
+
+![Pygame](https://img.shields.io/badge/Pygame-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Pymunk](https://img.shields.io/badge/Pymunk-2D_Physics-orange?style=for-the-badge)
+
+- **Pygame** — 2D game development, gameplay mechanics, event handling, rendering, and game loops.
+- **Pymunk** — 2D physics simulation, collision detection, and rigid body dynamics.
+
+#### 🤖 Machine Learning & Data Science
+
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-8CAAE6?style=for-the-badge&logo=scipy&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+
+- **NumPy** — Numerical computing and array operations.
+- **Pandas** — Data manipulation, cleaning, and analysis.
+- **Matplotlib** — Data visualization and plotting.
+- **SciPy** — Scientific computing and mathematical methods.
+- **Scikit-learn** — Classical Machine Learning, model training, and evaluation.
+
+#### 🔧 Development Tools
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-
-**Areas of Interest**
-
-- Machine Learning & Artificial Intelligence
-- Algorithms and Data Structures
-- Software Architecture
-- Backend Development
-- Computer Science Fundamentals
 
 ---
 
 ### 🚀 Featured Projects
 
-**John Ball** 🎮
+#### 🎮 John Ball
 
-A 2D platformer developed with Python and Pygame.
+A 2D platformer developed using Python and Pygame.
 
-An independent game development project focused on gameplay mechanics, level design, and bringing a creative idea to life.
+An independent game development project featuring custom levels, gameplay mechanics, physics, and original artwork.
+
+**[▶ Play John Ball on itch.io](https://danpl2006.itch.io/john-ball)**
 
 ---
 
-### 📚 Currently Exploring
+### 📚 Currently Learning
 
-- Deepening my understanding of Machine Learning
-- Algorithms and computational complexity
-- Computer networks and Internet architecture
-- Databases and system design
-- Software engineering and product development
+- C++ and its fundamentals.
+- Kotlin and Android development.
+- Algorithms and Data Structures.
+- Computer Networks and Internet Architecture.
+- Databases and Software Architecture.
+
+---
+
+### 🎯 Interests
+
+- Desktop Application Development
+- Android Application Development
+- Indie Game Development
+- Machine Learning & Artificial Intelligence
+- Software Engineering
+- Building Independent Products
 
 ---
 
 ### 📊 GitHub Statistics
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Danpl2006&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-### 💡 A Little More About Me
-
-- 🎯 Interested in creating products, not just writing code.
-- 🧠 Curious about how things work under the hood.
-- 🌱 Always learning something new.
-- 🛠️ Prefer building and experimenting over simply following tutorials.
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Danpl2006&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
-### 📫 Connect with Me
+### 📫 Find Me Around the Web
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/YOUR_USERNAME)
-
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Danpl2006)
+[![itch.io](https://img.shields.io/badge/itch.io-FA5C5C?style=for-the-badge&logo=itchdotio&logoColor=white)](https://danpl2006.itch.io/john-ball)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:styoda6@gmail.com)
 ---
 
-*"Great things are done by a series of small things brought together."*
+*Learning, building, and figuring things out one project at a time.*
