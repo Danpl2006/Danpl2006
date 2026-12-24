@@ -1,4 +1,4 @@
-# Hey, I'm Dany! 👋
+# Hey, I'm Dany! <
 
 ### Python Developer | Game Development | Machine Learning
 
